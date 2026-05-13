@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "appian": {
+      "command": "node",
+      "args": ["./appian-mcp-server/index.js"],
+      "env": {
+        "APPIAN_API_KEY": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkOWRkNWIxYi04ZjFlLWUwYjYtYWY3Yi0xNTViMDE5ZTk4M2UifQ.BOI6kaPVQaLaBRTou2BNUhSZL12C1cIVe_PUck5PYhU",
+        "APPIAN_BASE_URL": "https://appiandev.wns.com"
+      }
+    }
+  }
+}
